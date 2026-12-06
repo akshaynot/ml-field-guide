@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ML Field Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <button class="nb menu" id="menu" aria-label="Open contents">☰</button>
+    <div class="brand"><i aria-hidden="true"><b style="background:#e6261f"></b><b style="background:#0a5cff"></b><b style="background:#ffb400"></b><b style="background:#00a05a"></b></i>ML Field Guide<span class="long" style="font-weight:500;color:var(--mute)">&nbsp;· basic to advanced</span></div>
+    <div class="sp"></div>
+    <span class="count" id="count">Loading…</span>
+    <button class="nb" id="prev" aria-label="Previous page">←</button>
+    <button class="nb" id="next" aria-label="Next page">→</button>
+    <div class="bar" id="bar"></div>
+  </header>
+  <aside class="side"><input id="q" type="search" placeholder="Search topics, e.g. lasso" aria-label="Search topics"><nav id="nav"></nav></aside>
+  <main class="main"><div class="page" id="page"><p style="color:var(--mute)">Loading the course — 150 pages and the 3D engine…</p></div></main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="viz-core.js"></script>
+<script src="viz-a.js"></script>
+<script src="viz-b.js"></script>
+<script src="pages.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

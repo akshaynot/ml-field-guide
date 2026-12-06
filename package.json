@@ -1,0 +1,7 @@
+{
+  "name": "ml-field-guide",
+  "private": true,
+  "description": "Interactive 3D field guide to machine learning, based on CampusX 100 Days of ML",
+  "scripts": { "build:pages": "node build.js" },
+  "devDependencies": { "katex": "0.16.9", "marked": "12.0.2" }
+}
