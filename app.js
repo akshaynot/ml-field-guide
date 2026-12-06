@@ -75,6 +75,7 @@
     if (push && location.hash !== '#p' + i) history.replaceState(null, '', '#p' + i);
     try { localStorage.setItem('mlfg-page', i); } catch (e) {}
     markSide(); $('.side').classList.remove('open');
+    window.dispatchEvent(new CustomEvent('mlfg:page', { detail: { index: i } }));
   }
 
   // ---- events ----

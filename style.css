@@ -120,3 +120,28 @@ h1{font-size:clamp(30px,4vw,46px);line-height:1.06;margin:0 0 8px;text-wrap:bala
   .brand .long{display:none}
 }
 @media (max-width:520px){.count{display:none}.top{gap:8px}}
+
+/* read-aloud player */
+.tts{position:fixed;right:18px;bottom:18px;z-index:8;display:flex;flex-direction:column;align-items:flex-end;gap:10px;font-family:Figtree,system-ui,sans-serif}
+.tts-open{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 18px 0 14px;border-radius:24px;border:0;background:var(--ink);color:var(--bg);font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 8px 24px #0003;order:2}
+.tts[data-state=playing] .tts-open{background:var(--c);color:var(--cfg,#fff)}
+.tts-panel{order:1;width:min(340px,calc(100vw - 36px));background:var(--bg);color:var(--ink);border:1.5px solid var(--rule);border-radius:16px;padding:12px 14px 10px;box-shadow:0 12px 36px #0003}
+.tts-panel[hidden]{display:none}
+.tts-row{display:flex;gap:6px;align-items:center}
+.tts-b{min-width:44px;height:44px;border-radius:22px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;padding:0 10px}
+.tts-b:hover{border-color:var(--c)}
+.tts-main{flex:1;background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tts-x{min-width:36px;border:0;color:var(--mute)}
+.tts-prog{height:4px;border-radius:2px;background:var(--rule);margin:10px 0;overflow:hidden}
+.tts-prog i{display:block;height:100%;width:0;background:var(--c);transition:width .3s}
+.tts-f{display:flex;flex-direction:column;gap:3px;font-size:13px;font-weight:700;color:var(--mute);margin-bottom:8px}
+.tts-f select{height:40px;border-radius:10px;border:1.5px solid var(--rule);background:var(--soft);color:var(--ink);font:15px Figtree,sans-serif;padding:0 8px;max-width:100%}
+.tts-row2{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
+.tts-row2 .tts-f{width:96px}
+.tts-chk{display:flex;align-items:center;gap:8px;font-size:14px;min-height:40px;margin-bottom:8px;cursor:pointer}
+.tts-chk input{width:20px;height:20px;accent-color:var(--c)}
+.tts-note{font-size:12.5px;color:var(--mute);margin:2px 0 0;line-height:1.4}
+.tts-on{background:color-mix(in srgb,var(--c) 16%,transparent);border-radius:6px;box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 16%,transparent);transition:background .2s}
+pre.tts-on{box-shadow:0 0 0 3px var(--c)}
+@media (max-width:600px){.tts{right:12px;bottom:12px}.tts-open{height:44px;padding:0 14px}}
+@media print{.tts{display:none}}
